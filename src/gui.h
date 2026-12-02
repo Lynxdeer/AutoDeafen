@@ -234,7 +234,7 @@ class ConfigLayer : public geode::Popup {
                 percentageInput = TextInput::create(100.f, "%");
 
                 percentageInput->setCommonFilter(geode::CommonFilter::Float);
-                percentageInput->setWidth(80);
+                percentageInput->setContentWidth(80);
                 percentageInput->setPosition(enabledButton->getPosition() + ccp(0, -40));
                 percentageInput->setScale(0.85f);
                 percentageInput->setMaxCharCount(7);
