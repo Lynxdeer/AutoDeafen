@@ -139,6 +139,7 @@ class $modify(MyPauseLayer, PauseLayer) {
 		if (!(DEAFEN_ENABLED == defaultEnabled && defaultDeafenPercentage == DEAFEN_PERCENTAGE)) {
 
 			// not the most readable but nobody's reading it so idc
+			// fuck you im reading it
 			auto json = matjson::Value();
 			json["e"] = DEAFEN_ENABLED;
 			json["p"] = DEAFEN_PERCENTAGE;
@@ -159,8 +160,7 @@ class $modify(MyPauseLayer, PauseLayer) {
 	}
 	void customSetup() {
         PauseLayer::customSetup();
-        auto menu = this->getChildByID("right-button-menu");
-        
+        CCNode* menu = this->getChildByID("main-layer")->getChildByID("right-button-menu");
         auto sprite = CCSprite::createWithSpriteFrameName("GJ_musicOffBtn_001.png");
         auto btn = CCMenuItemSpriteExtra::create(sprite, sprite, this, menu_selector(MyPauseLayer::onAutoDeafenMenuClick));
         // auto btn = CCMenuItemExt::createSpriteExtra(
